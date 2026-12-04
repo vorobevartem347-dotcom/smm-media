@@ -18,10 +18,31 @@ FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 
+def wm_thumb(url, width=1920):
+    """Оригинал с Wikimedia → кэшированная миниатюра (так просит политика Wikimedia)."""
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/([0-9a-f])/([0-9a-f]{2})/([^/?]+)$", url)
+    if not m:
+        return url
+    a, ab, name = m.groups()
+    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{a}/{ab}/{name}/{width}px-{name}"
+
+
 def fetch(url):
-    r = requests.get(url, headers=UA, timeout=60)
-    r.raise_for_status()
-    return ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("RGB")
+    import time
+    last = None
+    for candidate in (wm_thumb(url), url):
+        for attempt in range(5):
+            time.sleep(2)
+            r = requests.get(candidate, headers=UA, timeout=60)
+            if r.status_code == 429:
+                last = r
+                time.sleep(15 * (attempt + 1))
+                continue
+            if r.ok:
+                return ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("RGB")
+            last = r
+            break
+    last.raise_for_status()
 
 
 def cover(img, w, h):
