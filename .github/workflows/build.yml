@@ -1,0 +1,30 @@
+name: build-media
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "jobs/**"
+      - "tools/build.py"
+permissions:
+  contents: write
+concurrency:
+  group: build-media
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - run: pip install -q edge-tts pillow requests
+      - run: python tools/build.py
+      - name: Commit built media
+        if: always()
+        run: |
+          git config user.name "smm-media-bot"
+          git config user.email "actions@github.com"
+          git add -A media || true
+          git diff --cached --quiet || (git commit -m "Собранные медиа" && git pull --rebase && git push)
