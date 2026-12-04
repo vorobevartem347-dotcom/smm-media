@@ -1,0 +1,51 @@
+[
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_moon.mp4",
+  "title": "Следы на Луне сохранятся миллионы лет",
+  "narration": "Следы, которые астронавты оставили на Луне в 1969 году, до сих пор на месте. На Луне нет ветра и дождя, поэтому стирать их почти нечему. Лунная пыль очень мелкая и острая, она держит форму, как мокрый песок. Медленно следы разрушают только крошечные метеориты и солнечное излучение. Учёные считают, что отпечатки ботинок могут пролежать миллионы лет.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Apollo_11_bootprint.jpg", "credit": "NASA / Buzz Aldrin, public domain"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Close-up_view_of_astronauts_foot_and_footprint_in_lunar_soil_%28as11-40-5880%29.jpg", "credit": "NASA, public domain"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg", "credit": "NASA / Neil Armstrong, public domain"}]},
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_crows.mp4",
+  "title": "Вороны запоминают лица людей",
+  "narration": "Вороны умеют узнавать человеческие лица. В известном эксперименте в Сиэтле учёные ловили птиц, надев определённые маски. Потом вороны годами кричали на людей в этих масках, даже на тех, кто их никогда не трогал. Более того, птицы научили узнавать «опасное лицо» других ворон и своих птенцов. Так что с соседскими воронами лучше дружить.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Murder_Members_%284459635043%29.jpg", "credit": "Kurt Bauschardt, CC BY-SA 2.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Corvus_Corax_Portrait_%28233752077%29.jpeg", "credit": "Michael Warnock, CC BY-SA 3.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Raven_portrait_%2889387%29.jpg", "credit": "Rhododendrites, CC BY-SA 4.0"}]},
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_hillier.mp4",
+  "title": "Озеро Хиллиер — розовое круглый год",
+  "narration": "На острове Мидл у южного побережья Австралии есть озеро цвета клубничного молока. Это озеро Хиллиер. Учёные считают, что розовый цвет ему дают микроскопические водоросли и бактерии, которые живут в очень солёной воде. Цвет держится круглый год. И если набрать эту воду в стакан, она всё равно останется розовой.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pink_Lake_%28Lake_Hillier%29_on_Middle_Island_off_the_coast_of_Esperance_Western_Australia.jpg", "credit": "Yodaobione, CC BY-SA 4.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Lake_Hillier_2_Middle_Island_Recherche_Archipelago_NR_IV-2011.JPG", "credit": "Aussie Oc, CC BY-SA 4.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Lake_Hillier_Shoreline_Pink_Hue_Salt_Deposite.jpg", "credit": "PruneCron, CC0"}]},
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_niepce.mp4",
+  "title": "Первой фотографии почти 200 лет",
+  "narration": "Самый старый сохранившийся снимок, сделанный камерой, появился во Франции около 1827 года. Его автор — изобретатель Нисефор Ньепс. Он снимал вид из окна своей мастерской на оловянную пластину, покрытую битумом. Выдержка длилась, по разным оценкам, от нескольких часов до нескольких дней. Поэтому солнце на снимке освещает здания сразу с двух сторон.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/View_from_the_Window_at_Le_Gras%2C_Joseph_Nic%C3%A9phore_Ni%C3%A9pce.jpg", "credit": "Nicéphore Niépce, public domain", "fit": true},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Untitled_%28point_de_vue%29%2C_Ni%C3%A9pce_1827_%E2%80%94_HRC_2020_%28cropped%29.jpg", "credit": "Nicéphore Niépce, public domain", "fit": true},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nic%C3%A9phore_Ni%C3%A9pce_-_Mus%C3%A9e_Nic%C3%A9phore_Ni%C3%A9pce_-_DSC06022.JPG", "credit": "Daderot, public domain"}]},
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_saturn.mp4",
+  "title": "Кольца Сатурна тоньше бумаги",
+  "narration": "Главные кольца Сатурна в поперечнике около двухсот семидесяти тысяч километров. А их толщина в основном всего от десяти метров до километра. Если уменьшить кольца до размеров футбольного поля, они получились бы тоньше листа бумаги. Состоят кольца из миллиардов кусочков льда — от пылинок до глыб размером с дом.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg", "credit": "NASA/JPL/Space Science Institute, public domain", "fit": true},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg", "credit": "NASA/JPL/Space Science Institute, public domain", "fit": true},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg", "credit": "NASA/JPL-Caltech/SSI/Cornell, public domain"}]},
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_welwitschia.mp4",
+  "title": "Растение с двумя листьями на тысячу лет",
+  "narration": "В пустыне Намиб растёт вельвичия. Всю жизнь, а она может длиться больше тысячи лет, это растение отращивает всего два листа. Они растут без остановки от самого основания, а концы постепенно истираются и расщепляются на ленты. Поэтому кажется, что листьев много. Часть воды вельвичия получает из морских туманов.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Welwitschia_mirabilis_-_Namib-Naukluft_National_Park_03.jpg", "credit": "Lidine Mia, CC BY-SA 4.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Namib%2C_Welwitschia_mirabilis.jpg", "credit": "Schnobby, CC BY-SA 3.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Welwitschia_mirabilis_%28female%29.jpg", "credit": "Hans Hillewaert, CC BY-SA 4.0"}]},
+ {"type": "reel", "out": "media/real_fakt/2026-12/rf_2026-12-10_wall.mp4",
+  "title": "Великую Китайскую стену не видно с Луны",
+  "narration": "Есть популярный миф, будто Великую Китайскую стену видно из космоса и даже с Луны. Это не так. Ширина стены — всего несколько метров, а цветом она почти сливается с окружающей землёй. Даже с орбиты, примерно с четырёхсот километров, разглядеть её без оптики почти невозможно. Об этом рассказывали и сами космонавты.",
+  "slides": [
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_Mutianyu_section_of_the_Great_Wall_of_China.jpg", "credit": "Lloyd Tudor, CC BY-SA 4.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/1/10/20090529_Great_Wall_8185.jpg", "credit": "Jakub Hałun, CC BY-SA 3.0"},
+   {"src": "https://upload.wikimedia.org/wikipedia/commons/5/55/ISS-47_Beijing%2C_China_at_night.jpg", "credit": "NASA/Tim Kopra, public domain"}]}
+]

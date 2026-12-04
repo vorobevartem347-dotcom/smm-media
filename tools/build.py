@@ -110,7 +110,7 @@ def caption_layer(w, h, text, title=None):
             d.text(((w - tw) / 2, y), ln, font=ft, fill="white", stroke_width=3, stroke_fill="black")
             y += 80
     f = ImageFont.truetype(FONT_BOLD, 52)
-    lines = textwrap.wrap(text, 30)
+    lines = textwrap.wrap(text, 26)
     y = h - 330 - (len(lines) - 1) * 70 // 2
     for ln in lines:
         tw = d.textlength(ln, font=f)
