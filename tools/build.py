@@ -121,7 +121,16 @@ def caption_layer(w, h, text, title=None):
 
 async def tts(text, voice, path, rate):
     import edge_tts
-    await edge_tts.Communicate(text, voice, rate=rate).save(path)
+    last = None
+    for attempt in range(8):
+        try:
+            await edge_tts.Communicate(text, voice, rate=rate).save(path)
+            if os.path.getsize(path) > 1000:
+                return
+        except Exception as e:  # noqa: BLE001 — сервис озвучки иногда обрывает соединение
+            last = e
+        await asyncio.sleep(10 + attempt * 10)
+    raise last or RuntimeError("tts failed")
 
 
 def duration(path):
