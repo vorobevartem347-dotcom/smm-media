@@ -91,31 +91,55 @@ def split_sentences(text):
     return [p for p in parts if p]
 
 
-def caption_layer(w, h, text, title=None):
+def chunk_phrases(sentence, max_chars=70):
+    """Длинное предложение режем на фразы для субтитров (по запятым/тире, иначе по словам)."""
+    parts, cur = [], ""
+    for piece in re.split(r"(?<=[,;:])\s+|\s+(?=— )", sentence):
+        if len(cur) + len(piece) + 1 <= max_chars or not cur:
+            cur = (cur + " " + piece).strip()
+        else:
+            parts.append(cur)
+            cur = piece
+    if cur:
+        parts.append(cur)
+    out = []
+    for p in parts:
+        out.extend(textwrap.wrap(p, max_chars) if len(p) > max_chars * 1.3 else [p])
+    return out
+
+
+def shade_layer(w, h, title=None):
+    """Статичный слой: затемнения сверху/снизу и заголовок (на первом слайде)."""
     layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    # затемнение снизу и сверху для читаемости
-    for i in range(700):
-        a = int(200 * (i / 700) ** 1.6)
-        d.line((0, h - 700 + i, w, h - 700 + i), fill=(0, 0, 0, a))
+    for i in range(900):
+        a = int(190 * (i / 900) ** 1.5)
+        d.line((0, h - 900 + i, w, h - 900 + i), fill=(0, 0, 0, a))
     if title:
-        for i in range(380):
-            a = int(170 * (1 - i / 380) ** 1.6)
+        for i in range(520):
+            a = int(180 * (1 - i / 520) ** 1.5)
             d.line((0, i, w, i), fill=(0, 0, 0, a))
         ft = ImageFont.truetype(FONT_BOLD, 64)
-        lines = textwrap.wrap(title, 24)
-        y = 150
-        for ln in lines:
+        y = 230
+        for ln in textwrap.wrap(title, 24):
             tw = d.textlength(ln, font=ft)
             d.text(((w - tw) / 2, y), ln, font=ft, fill="white", stroke_width=3, stroke_fill="black")
-            y += 80
-    f = ImageFont.truetype(FONT_BOLD, 52)
-    lines = textwrap.wrap(text, 26)
-    y = h - 330 - (len(lines) - 1) * 70 // 2
+            y += 82
+    return layer
+
+
+def subtitle_layer(w, h, text):
+    """Субтитр в безопасной зоне Reels: выше нижних ~420px интерфейса Instagram."""
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    f = ImageFont.truetype(FONT_BOLD, 56)
+    lines = textwrap.wrap(text, 24)
+    lh = 74
+    y = h - 480 - len(lines) * lh
     for ln in lines:
         tw = d.textlength(ln, font=f)
-        d.text(((w - tw) / 2, y), ln, font=f, fill="white", stroke_width=3, stroke_fill="black")
-        y += 70
+        d.text(((w - tw) / 2, y), ln, font=f, fill="white", stroke_width=4, stroke_fill="black")
+        y += lh
     return layer
 
 
@@ -157,18 +181,43 @@ def build_reel(job):
     for i, (slide, g) in enumerate(zip(slides, groups)):
         dur = total * chars[i] / sum(chars)
         base = framed(fetch(slide["src"]), W, H, blur=30) if slide.get("fit") else cover(fetch(slide["src"]), W, H)
-        base = credit(base, slide.get("credit", ""), 22)
-        frame = base.convert("RGBA")
-        frame.alpha_composite(caption_layer(W, H, " ".join(g), job.get("title") if i == 0 else None))
         still = os.path.join(tmp, f"s{i}.png")
-        frame.convert("RGB").save(still)
-        seg = os.path.join(tmp, f"s{i}.mp4")
+        base.save(still)
+        # статичный слой: затемнение, заголовок, подпись автора фото
+        static = shade_layer(W, H, job.get("title") if i == 0 else None)
+        if slide.get("credit"):
+            d = ImageDraw.Draw(static)
+            fc = ImageFont.truetype(FONT_REG, 22)
+            tw = d.textlength(slide["credit"], font=fc)
+            d.text((W - tw - 36, H - 440), slide["credit"], font=fc, fill=(220, 220, 220), stroke_width=2, stroke_fill="black")
+        static_path = os.path.join(tmp, f"o{i}.png")
+        static.save(static_path)
+        # субтитры: короткие фразы по очереди, время по длине фразы
+        phrases = [p for s in g for p in chunk_phrases(s)] or [""]
+        weights = [max(1, len(p)) for p in phrases]
+        inputs, filters, t0 = [], [], 0.0
+        prev = "[v0]"
+        for k, (p, wgt) in enumerate(zip(phrases, weights)):
+            t1 = t0 + dur * wgt / sum(weights)
+            sp = os.path.join(tmp, f"t{i}_{k}.png")
+            subtitle_layer(W, H, p).save(sp)
+            inputs += ["-i", sp]
+            nxt = f"[v{k+1}]"
+            filters.append(f"{prev}[{k+2}:v]overlay=0:0:enable='between(t,{t0:.3f},{t1:.3f})'{nxt}")
+            prev, t0 = nxt, t1
         frames = int(dur * FPS) + 1
         zoom = "min(zoom+0.0006,1.12)" if i % 2 == 0 else "if(eq(on,0),1.12,max(zoom-0.0006,1.0))"
+        fc_graph = (f"[0:v]scale={W*2}:{H*2},zoompan=z='{zoom}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS}[z];"
+                    f"[z][1:v]overlay=0:0[v0];" + ";".join(filters))
+        seg = os.path.join(tmp, f"s{i}.mp4")
         subprocess.check_call([
-            "ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", still,
-            "-vf", f"scale={W*2}:{H*2},zoompan=z='{zoom}':d={frames}:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x{H}:fps={FPS}",
-            "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", seg])
+            "ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", still, "-i", static_path, *inputs,
+            "-filter_complex", fc_graph, "-map", prev,
+            "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), seg])
+        if i == 0:
+            first = Image.open(still).convert("RGBA")
+            first.alpha_composite(static)
+            first.convert("RGB").save(os.path.join(tmp, "cover.jpg"), quality=90)
         seg_paths.append(seg)
     lst = os.path.join(tmp, "list.txt")
     with open(lst, "w") as fh:
@@ -181,7 +230,7 @@ def build_reel(job):
                            "-movflags", "+faststart", job["out"]])
     # обложка — первый кадр
     cover_path = job["out"].rsplit(".", 1)[0] + "_cover.jpg"
-    Image.open(os.path.join(tmp, "s0.png")).convert("RGB").save(cover_path, quality=90)
+    Image.open(os.path.join(tmp, "cover.jpg")).save(cover_path, quality=90)
 
 
 BUILDERS = {"post_image": build_post_image, "story_image": build_story_image, "reel": build_reel}
