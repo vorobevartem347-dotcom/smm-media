@@ -143,18 +143,38 @@ def subtitle_layer(w, h, text):
     return layer
 
 
+PIPER_VOICE = "ru_RU-dmitri-medium"
+PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/ru/ru_RU/dmitri/medium/"
+
+
+def piper_tts(text, path):
+    """Запасная офлайн-озвучка Piper (русский голос Дмитрий)."""
+    model = f"/tmp/{PIPER_VOICE}.onnx"
+    for ext in (".onnx", ".onnx.json"):
+        if not os.path.exists(model.replace(".onnx", ext)):
+            r = requests.get(PIPER_URL + PIPER_VOICE + ext, timeout=120)
+            r.raise_for_status()
+            open(model.replace(".onnx", ext), "wb").write(r.content)
+    wav = path + ".wav"
+    subprocess.run(["piper", "--model", model, "--output_file", wav, "--length_scale", "0.95"],
+                   input=text.encode("utf-8"), check=True)
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-b:a", "160k", path])
+
+
 async def tts(text, voice, path, rate):
-    import edge_tts
-    last = None
-    for attempt in range(8):
-        try:
-            await edge_tts.Communicate(text, voice, rate=rate).save(path)
-            if os.path.getsize(path) > 1000:
-                return
-        except Exception as e:  # noqa: BLE001 — сервис озвучки иногда обрывает соединение
-            last = e
-        await asyncio.sleep(10 + attempt * 10)
-    raise last or RuntimeError("tts failed")
+    try:
+        import edge_tts
+        for attempt in range(3):
+            try:
+                await edge_tts.Communicate(text, voice, rate=rate).save(path)
+                if os.path.getsize(path) > 1000:
+                    return
+            except Exception as e:  # noqa: BLE001 — сервис иногда обрывает соединение
+                print("edge-tts:", repr(e)[:120])
+            await asyncio.sleep(8)
+    except ImportError:
+        pass
+    piper_tts(text, path)
 
 
 def duration(path):
