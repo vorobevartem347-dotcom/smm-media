@@ -1,0 +1,1209 @@
+[
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-18_lunokhod.mp4",
+  "title": "Первый луноход был советским",
+  "narration": "В ноябре 1970 года станция «Луна-17» доставила на Луну «Луноход-1». Это был первый в истории планетоход. Им управляли с Земли, и сигнал шёл с задержкой в несколько секунд. Вместо запланированных трёх месяцев луноход проработал почти одиннадцать и проехал больше десяти километров.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Soviet_moonrover.JPG",
+    "credit": "Petar Milošević, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Lunokhod_1_-_Control_panel_-_Fragment_A.jpg",
+    "credit": "Vcarceler, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-19_koala.mp4",
+  "title": "Коала спит почти весь день",
+  "narration": "Коала проводит во сне до двадцати часов в сутки. Причина в еде: листья эвкалипта очень бедны питательными веществами и к тому же ядовиты. На их переваривание уходит много энергии. Поэтому коала экономит силы и почти всё время дремлет на дереве.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Sa-sleeping-koala.JPG",
+    "credit": "Sanjay Acharya, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/KOALA_SLEEPING_-_KOALA_GARDENS.jpg",
+    "credit": "Jerrye & Roy Klotz MD, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Koala_sleeping-edit.jpg",
+    "credit": "Luciano Roth Coelho, CC BY-SA 2.5",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-19_klyuchevskaya.mp4",
+  "title": "Самый высокий действующий вулкан Евразии",
+  "narration": "Ключевская сопка на Камчатке — самый высокий действующий вулкан Евразии. Её высота около четырёх тысяч семисот пятидесяти метров, и она меняется от извержения к извержению. Вулкан извергается часто, и его вершина почти всегда курится.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Klju%C4%8Devskaja_za_v%C3%BDchodu_slunce.jpg",
+    "credit": "Tamten, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Klyuchevskaya_Sopka_eruption_-_Kamchatka%2C_Russian_Federation_-_Summer_1993_04.jpg",
+    "credit": "Giorgio Galeotti, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Klyuchevskaya_Sopka_-_Kamchatka%2C_Russian_Federation_-_Summer_1993.jpg",
+    "credit": "Giorgio Galeotti, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-19_bug.mp4",
+  "title": "Первый компьютерный «баг» был настоящим мотыльком",
+  "narration": "В 1947 году инженеры, работавшие с компьютером Harvard Mark II, нашли в нём мотылька, застрявшего в реле. Они вклеили его в журнал с подписью о первом найденном «жуке». Само слово «баг» для ошибок использовали и раньше, но этот мотылёк стал знаменитым.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/First_Computer_Bug%2C_1947.jpg",
+    "credit": "Naval Surface Warfare Center, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Commodore_Grace_M._Hopper%2C_USN_%28covered%29.jpg",
+    "credit": "James S. Davis, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-19_iris.mp4",
+  "title": "Радужка глаза уникальна, как отпечаток пальца",
+  "narration": "Рисунок радужной оболочки глаза у каждого человека свой. Он складывается ещё до рождения и почти не меняется всю жизнь. Даже у однояйцевых близнецов радужки разные. Поэтому сканеры радужки используют для распознавания людей.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Eye_iris.jpg",
+    "credit": "Petr Novák, Wikipedia, CC BY-SA 2.5",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Human_eye_in_dim_light.jpg",
+    "credit": "Rapidreflex, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/Human_eye%2C_anterior_view.jpg",
+    "credit": "Rapidreflex, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-20_icewater.mp4",
+  "title": "Вода при замерзании расширяется",
+  "narration": "Почти все вещества при замерзании сжимаются, а вода расширяется примерно на девять процентов. Поэтому лёд легче воды и плавает. Благодаря этому водоёмы замерзают сверху, а подо льдом рыбы спокойно зимуют.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/65/Ice_crystals_on_the_box.jpg",
+    "credit": "Brocken Inaglory, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frostedbubble2.jpg",
+    "credit": "Daniela Rapavá, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Ice_crystals_bud_20200121.jpg",
+    "credit": "Daniel Kraft, CC BY-SA 3.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-20_bamboo.mp4",
+  "title": "Бамбук растёт почти на метр в сутки",
+  "narration": "Некоторые виды бамбука — самые быстрорастущие растения на Земле. В сезон роста они могут вытянуться почти на девяносто сантиметров за сутки. При этом бамбук — не дерево, а трава.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bamboo_Forest%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg",
+    "credit": "Basile Morin, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Bamboo_Grove%2C_Arashiyama%2C_Kyoto%2C_Japan.jpg",
+    "credit": "Basile Morin, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Bamboo-Lined_Forest_Trail_in_Tadoba_Andhari_National_Park.jpg",
+    "credit": "Rohit Sharma, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-20_belka.mp4",
+  "title": "Белка и Стрелка вернулись из космоса",
+  "narration": "Девятнадцатого августа 1960 года собаки Белка и Стрелка провели в космосе больше суток и благополучно вернулись. Это был первый орбитальный полёт, из которого живые существа вернулись невредимыми. Позже у Стрелки родились щенки, и одного из них подарили семье президента США.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Space_flight_of_dogs_Belka_and_Strelka._img_02.jpg",
+    "credit": "Dmitry Makeev (скан), Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Space_flight_of_dogs_Belka_and_Strelka._img_01.jpg",
+    "credit": "Dmitry Makeev (скан), Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Belka_and_Strelka.jpg",
+    "credit": "Музей космонавтики / Главархив Москвы, CC BY 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-20_seaotter.mp4",
+  "title": "Каланы спят, держась за лапы",
+  "narration": "Каланы, или морские выдры, спят прямо на воде, лёжа на спине. Чтобы течение не разнесло их в разные стороны, они держатся за лапы или заворачиваются в водоросли. А ещё калан умеет колоть раковины камнем, положив его себе на живот.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sea-otter-morro-bay_13.jpg",
+    "credit": "Mike Baird, CC BY 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Northern_sea_otters_%28Enhydra_lutris_kenyoni%29_Tofino.jpg",
+    "credit": "Charles J. Sharp, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sea_otter_nursing02.jpg",
+    "credit": "Mike Baird, CC BY 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-21_geysers.mp4",
+  "title": "Долина гейзеров на Камчатке",
+  "narration": "Долину гейзеров на Камчатке открыли в 1941 году. Её нашла геолог Татьяна Устинова. Здесь на нескольких километрах бьют десятки гейзеров и сотни горячих источников. Это одно из крупнейших гейзерных полей в мире.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Valley_of_Geysers_%28Kamchatka%2C_2020%29-3.jpg",
+    "credit": "Rubin16, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Valley_of_Geysers_%28Kamchatka%2C_2020%29-1.jpg",
+    "credit": "Rubin16, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Valley_of_Geysers_%28Kamchatka%2C_2020%29-2.jpg",
+    "credit": "Rubin16, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-21_eiffel.mp4",
+  "title": "Эйфелева башня летом становится выше",
+  "narration": "Эйфелева башня сделана из железа, а металл расширяется при нагреве. В жаркий день башня может стать выше примерно на пятнадцать сантиметров. А её верхушка слегка отклоняется от солнца, потому что одна сторона нагревается сильнее другой.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg",
+    "credit": "Benh Lieu Song, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg",
+    "credit": "Jorge Royan, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg",
+    "credit": "Louis-Emile Durandelle, Public domain",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-21_vessels.mp4",
+  "title": "В теле десятки тысяч километров сосудов",
+  "narration": "Если вытянуть в одну линию все кровеносные сосуды взрослого человека, по оценкам получится около ста тысяч километров. Это больше двух оборотов вокруг Земли. Большую часть этой длины составляют крошечные капилляры.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Blood_vessels_structure.jpg",
+    "credit": "Vslv, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Meyers_b3_s0084a.jpg",
+    "credit": "Bibliographisches Institut, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Blood_vessel_networks_in_bone.png",
+    "credit": "Mohsin Ali, CC BY-SA 4.0",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-21_soundwater.mp4",
+  "title": "В воде звук идёт в четыре раза быстрее",
+  "narration": "В воздухе звук распространяется примерно со скоростью трёхсот сорока метров в секунду. А в воде почти полтора километра в секунду, то есть в четыре с лишним раза быстрее. Поэтому киты могут слышать друг друга за сотни километров.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Humpback_Whale_Underwater_%2837209287981%29.jpg",
+    "credit": "NOAA National Marine Sanctuaries, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/HIHWNMS_Humpback_Whale_Underwater_%2849530678743%29.jpg",
+    "credit": "NOAA National Marine Sanctuaries, CC BY 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-22_rafflesia.mp4",
+  "title": "Самый большой цветок пахнет гнилым мясом",
+  "narration": "Цветок раффлезии Арнольди бывает до метра в диаметре и весит до десяти килограммов. У этого растения нет ни листьев, ни стебля: оно паразитирует на лианах. А пахнет цветок гниющим мясом, чтобы привлекать мух-опылителей.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Rafflesia_Arnoldii_Batang_Palupuah_Indonesia.jpg",
+    "credit": "Maizal Chaniago, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Rafflesia_arnoldii%2C_Sumatra.jpg",
+    "credit": "LukeTriton, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Rafflesia_arnoldii_Bengkulu_01.jpg",
+    "credit": "SofianRafflesia, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-22_opportunity.mp4",
+  "title": "Марсоход рассчитывали на 90 дней, а он работал 15 лет",
+  "narration": "Марсоход Opportunity сел на Марс в январе 2004 года. Инженеры рассчитывали, что он проработает около девяноста марсианских суток. А он работал почти пятнадцать лет и проехал больше сорока пяти километров. Связь с ним пропала только в 2018 году во время огромной пылевой бури.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/NASA_Mars_Rover.jpg",
+    "credit": "NASA/JPL/Cornell, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Opportunity_PIA03240.jpg",
+    "credit": "NASA/JPL, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Opportunity_Rover_Traverse_Map.png",
+    "credit": "Plan8-63, CC BY-SA 4.0",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-22_woodpecker.mp4",
+  "title": "Язык дятла обвивает череп",
+  "narration": "У дятла очень длинный язык. В клюве он не помещается, поэтому прячется в голове: подъязычные кости обходят череп сзади. Так дятел достаёт личинок из глубоких ходов в коре. А сам язык липкий и с крошечными зазубринами на кончике.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Acorn_woodpecker_holding_a_nut_in_its_beak-0225.jpg",
+    "credit": "Frank Schulenburg, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Downy_woodpecker_in_PP_%2890879%29.jpg",
+    "credit": "Rhododendrites, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Acorn_woodpecker_%28Melanerpes_formicivorus_flavigula%29_female_Las_Tangaras_2.jpg",
+    "credit": "Charles J. Sharp, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-22_oymyakon.mp4",
+  "title": "Оймякон — полюс холода",
+  "narration": "Посёлок Оймякон в Якутии называют полюсом холода. Здесь зимой морозы под минус пятьдесят — обычное дело. Самой низкой считается температура около минус шестидесяти восьми градусов. При этом люди живут здесь постоянно, а дети ходят в школу.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Oymyakon_-_190228_DSC_5642.jpg",
+    "credit": "Ilya Varlamov, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/20190228_Oymyakon_Russia.jpg",
+    "credit": "Ilya Varlamov, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Me_in_Oymyakon_%289726746348%29.jpg",
+    "credit": "Maarten Takens, CC BY-SA 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-23_shukhov.mp4",
+  "title": "Шуховская башня из сетки",
+  "narration": "Шуховскую башню в Москве построили в 1922 году по проекту инженера Владимира Шухова. Она собрана из прямых стальных балок, которые образуют изогнутую сетку. Такая конструкция лёгкая и прочная одновременно. Башня передавала радиосигнал по всей стране.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Moscow%2C_Shukhov_Tower_in_February_2014_%2812323901763%29.jpg",
+    "credit": "Sergey Norin, CC BY 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Shukhov_Tower%2C_1925_photo_by_Wide_World.jpg",
+    "credit": "Wide World Photos, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Moscow%2C_Shukhov_Tower_in_February_2014_%2812323904143%29.jpg",
+    "credit": "Sergey Norin, CC BY 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-23_goosebumps.mp4",
+  "title": "Мурашки — привет от предков",
+  "narration": "Когда холодно или страшно, крошечные мышцы у волос сокращаются, и волоски встают дыбом. У наших покрытых шерстью предков это помогало сохранять тепло и казаться крупнее. У человека шерсти почти не осталось, а рефлекс сохранился.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Goose_bumps_on_arm_of_female_at_beach.jpg",
+    "credit": "Pilettes, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/2003-09-17_Goose_bumps.jpg",
+    "credit": "Ildar Sagdejev (Specious), CC BY-SA 3.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-23_sunlight.mp4",
+  "title": "Свет Солнца идёт до нас 8 минут",
+  "narration": "Свету от Солнца нужно около восьми минут и двадцати секунд, чтобы долететь до Земли. Значит, мы всегда видим Солнце таким, каким оно было несколько минут назад. А свет от далёких звёзд мог отправиться в путь тысячи лет назад.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+    "credit": "NASA/SDO, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Sun_-_SDO_-_2014-06-10_304.jpg",
+    "credit": "NASA/SDO, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/August_2010_CME_SDO_Multi-Wavelength.jpg",
+    "credit": "NASA/SDO, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-23_pineapple.mp4",
+  "title": "Ананас растёт не на пальме",
+  "narration": "Многие думают, что ананас растёт на дереве. На самом деле это низкое растение, похожее на большой пучок жёстких листьев. Из его центра вырастает один плод. А сам ананас — это много сросшихся ягод.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%28Pineapple_field_on_Kauai_Island%2C_United_States%29_-_DPLA_-_e5db88a25bc6fe2d0bcf9de50a262205.jpg",
+    "credit": "Sherwin Carlquist, CC BY 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/PINEAPPLE_FIELDS._ABOUT_ONE_THIRD_OF_MOLOKAI%27S_RESIDENTS_ARE_CONNECTED_WITH_PINEAPPLE_PRODUCTION%2C_BUT_PLANTING_WILL..._-_NARA_-_554029.jpg",
+    "credit": "Charles O'Rear / NARA, Public domain",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-24_phobos.mp4",
+  "title": "Спутник Марса Фобос медленно падает",
+  "narration": "Фобос, спутник Марса, обращается очень близко к планете и постепенно приближается к ней. Учёные считают, что через десятки миллионов лет приливные силы разорвут его на части. Обломки могут образовать вокруг Марса кольцо, похожее на кольца Сатурна.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Phobos_colour_2008.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Phobos_edit_2.jpg",
+    "credit": "NASA/JPL-Caltech/University of Arizona, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Moon_Phobos_Deimos.png",
+    "credit": "NASA, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-24_leafcutter.mp4",
+  "title": "Муравьи, которые выращивают грибы",
+  "narration": "Муравьи-листорезы не едят листья, которые носят. Они пережёвывают их и выращивают на этой массе грибы. Грибами и кормится вся колония. В одном муравейнике могут жить миллионы муравьёв, а их грибные сады занимают целые подземные залы.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Leafcutter_ants_in_Brazil.JPG",
+    "credit": "Rance.hesketh, CC BY 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Leafcutter_Ants_%2841234705162%29.jpg",
+    "credit": "gailhampshire, CC BY 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Leafcutter_ant_with_leaf.jpg",
+    "credit": "Matheysil, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-24_lenapillars.mp4",
+  "title": "Ленские столбы в Якутии",
+  "narration": "Вдоль реки Лена в Якутии на десятки километров тянутся каменные столбы высотой до сотни метров. Это Ленские столбы. Их создали ветер, вода и мороз, которые веками разрушали известняк. Здесь же учёные находили древние окаменелости.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lena_Pillars_20050716_13.JPG",
+    "credit": "ZankaM, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Lena_Pillars_20050716_16.JPG",
+    "credit": "ZankaM, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Lena_Pillars_20050716_9.JPG",
+    "credit": "ZankaM, CC BY-SA 3.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-24_popov.mp4",
+  "title": "Радио Попова",
+  "narration": "Седьмого мая 1895 года физик Александр Попов показал в Петербурге прибор, который принимал электромагнитные волны. Позже он передал одну из первых радиограмм. Поэтому седьмое мая в России отмечают как День радио.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/The_Soviet_Union_1949_CPA_1395_stamp_%28Radio_Day._A._S._Popov_and_radio_equipment%29.jpg",
+    "credit": "Почта СССР, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/The_Soviet_Union_1949_CPA_1396_stamp_%28Radio_Day._Popov_demonstrating_radio_to_admiral_Makarov%29.jpg",
+    "credit": "Почта СССР, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/The_Soviet_Union_1949_CPA_1397_stamp_%28Radio_Day._A._S._Popov_and_radio_equipment%29.jpg",
+    "credit": "Почта СССР, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-25_stapes.mp4",
+  "title": "Самая маленькая кость — в ухе",
+  "narration": "Самая маленькая кость человека — стремечко в среднем ухе. Её длина около трёх миллиметров. Вместе с молоточком и наковальней она передаёт колебания от барабанной перепонки во внутреннее ухо. Без этих косточек мы слышали бы гораздо хуже.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Three_views_of_the_middle_ear.png",
+    "credit": "RWhitwam, CC BY-SA 4.0",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Anatomy_of_the_ear%2C_John_Cunningham_Saunders_Wellcome_L0035339.jpg",
+    "credit": "Wellcome Collection, CC BY 4.0",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-25_glass.mp4",
+  "title": "Старые окна не «стекают»",
+  "narration": "Есть миф, что стекло — очень медленная жидкость, и поэтому старые окна внизу толще. Это неправда. Раньше стекло просто не умели делать ровным, и стекольщики ставили его толстой стороной вниз. Чтобы стекло заметно «стекло», не хватило бы и возраста Вселенной.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Temple_Church_-_Old_glass_diamond_pane_%282%29_-_geograph.org.uk_-_4360651.jpg",
+    "credit": "Rob Farrow, CC BY-SA 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Roman_window_glass_%28FindID_515459%29.jpg",
+    "credit": "The Portable Antiquities Scheme, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Window_Glass_from_Wickenby_%28FindID_444303%29.jpg",
+    "credit": "North Lincolnshire Museum, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-25_tjikko.mp4",
+  "title": "Ели в Швеции около 9500 лет",
+  "narration": "В горах Швеции растёт ель, которую назвали Старый Тикко. Сам ствол не такой старый, но корневая система, по данным радиоуглеродного анализа, живёт около девяти с половиной тысяч лет. Ель всё это время отращивала новые стволы от тех же корней.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/20150819_155611-old-tjikko-complete.jpg",
+    "credit": "Karl Brodowsky, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Old-Tjikko-2011-07-19-001.jpg",
+    "credit": "Karl Brodowsky, CC BY 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Old-Tjikko-2015-A-IS.jpg",
+    "credit": "Karl Brodowsky, CC BY-SA 3.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-25_ceres.mp4",
+  "title": "Церера — карликовая планета в поясе астероидов",
+  "narration": "Самый крупный объект пояса астероидов — Церера. Её диаметр около девятисот пятидесяти километров, и это карликовая планета, как Плутон. Зонд Dawn нашёл на ней яркие пятна — отложения солей. Учёные считают, что под поверхностью Цереры могут быть остатки солёной воды.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ceres_-_RC3_-_Dantu_Crater_%2821749311993%29.jpg",
+    "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Not-Planetary_Terrestrial_Bodies_Comparison.jpg",
+    "credit": "NASA и др., Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-26_reindeer.mp4",
+  "title": "Северный олень видит ультрафиолет",
+  "narration": "Северные олени различают ультрафиолетовый свет. Зимой в Арктике это помогает выживать. Снег отражает ультрафиолет, а мех хищников и мокрый лишайник его поглощают. Поэтому на белом фоне волк и еда видны оленю тёмными пятнами.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Caribou_along_a_winter_trail.jpg",
+    "credit": "USFWS Alaska, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Rangifer_tarandus_-_Syracuse_Zoo.jpg",
+    "credit": "Dave Pape, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Caribou_along_a_winter_trail_-_52827906971.jpg",
+    "credit": "USFWS Alaska, Public domain",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-26_caspian.mp4",
+  "title": "Каспийское море — на самом деле озеро",
+  "narration": "Каспийское море не связано с Мировым океаном, поэтому географы считают его крупнейшим озером на Земле. Его площадь около трёхсот семидесяти тысяч квадратных километров. Вода в нём солоноватая, а уровень лежит ниже уровня океана.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Caspian_Sea_from_orbit.jpg",
+    "credit": "Jeff Schmaltz, NASA MODIS, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/Caspian_Sea_Beach%2C_Azerbaijan.jpg",
+    "credit": "Fanti Salms, CC BY-SA 4.0",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-26_trafficlight.mp4",
+  "title": "Первый светофор был газовым",
+  "narration": "Первый светофор появился в Лондоне в 1868 году, рядом со зданием парламента. Им управлял полицейский, а ночью сигнал подсвечивали газовым фонарём. Вскоре фонарь взорвался, и проект надолго забросили. Электрические светофоры появились только в XX веке.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Traffic_lights_at_Manchester_St%2C_Christchurch%2C_New_Zealand_04.jpg",
+    "credit": "Michal Klajban, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Traffic_lights_in_Turin_2021.jpg",
+    "credit": "Reddalo, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-26_helium.mp4",
+  "title": "Почему от гелия голос становится смешным",
+  "narration": "После вдоха гелия голос звучит писклявым. Но связки при этом не начинают звучать выше. В гелии звук идёт почти в три раза быстрее, чем в воздухе, и меняется тембр: высокие обертоны становятся громче. Поэтому голос кажется мультяшным.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Toy_Balloons%2C_Helium_Balloons_in_the_sky.jpg",
+    "credit": "Conrad 7, CC0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Balloons_in_the_sky.jpg",
+    "credit": "Crystal, CC BY 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Heart_Balloons_in_the_sky_%2824190361616%29.jpg",
+    "credit": "VillageHero, CC BY-SA 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-27_venusflytrap.mp4",
+  "title": "Мухоловка умеет считать до двух",
+  "narration": "Венерина мухоловка захлопывает ловушку не сразу. На её листьях есть чувствительные волоски. Ловушка закрывается, только если волоски тронули дважды за короткое время. Так растение не тратит силы на капли дождя и падающий мусор.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Venus_Flytrap_showing_trigger_hairs.jpg",
+    "credit": "Noah Elhardt, CC BY-SA 2.5",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Venus_Flytrap_Dionaea_muscipula_%2826455092815%29.jpg",
+    "credit": "Len Worthington, CC BY-SA 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Venus_flytrap_%28Dionaea_muscipula%29_Zagreb_Botanical_Garden_1060.jpg",
+    "credit": "ImagePerson, CC BY 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-27_tereshkova.mp4",
+  "title": "Первая женщина в космосе",
+  "narration": "Шестнадцатого июня 1963 года Валентина Терешкова отправилась в космос на корабле «Восток-6». Ей было двадцать шесть лет. За почти трое суток она сорок восемь раз облетела Землю. Позывной Терешковой был «Чайка».",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/RIAN_archive_612748_Valentina_Tereshkova.jpg",
+    "credit": "Александр Моклецов / РИА Новости, CC BY-SA 3.0",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Soviet_Union_1963_CPA_2889_stamp_%28Second_%27Team%27_Manned_Space_Flight._Valentina_Tereshkova_in_space_helmet%29_cancelled.jpg",
+    "credit": "Почта СССР, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Vostok-6_meeting.jpg",
+    "credit": "mos.ru, CC BY 4.0",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-27_monarch.mp4",
+  "title": "Бабочки, которые летят тысячи километров",
+  "narration": "Бабочки-монархи каждую осень улетают из Канады и США зимовать в горы Мексики. Некоторые пролетают больше четырёх тысяч километров. При этом путь в одну сторону проделывает одно поколение бабочек, а обратно возвращаются уже их потомки.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Monarch_butterflies_%28Danaus_plexippus_plexippus%29_Piedra_Herrada_2.jpg",
+    "credit": "Charles J. Sharp, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Abetos%2C_Reserva_de_la_Biosfera_de_la_Mariposa_Monarca.jpg",
+    "credit": "Juan Carlos Fonseca Mata, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Ejido_El_Rosario_%28Reserva_de_la_Biosfera_de_la_Mariposa_Monarca%29.jpg",
+    "credit": "Juan Carlos Fonseca Mata, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-27_angel.mp4",
+  "title": "Самый высокий водопад в мире",
+  "narration": "Водопад Анхель в Венесуэле — самый высокий водопад на Земле. Его высота около девятисот восьмидесяти метров. Вода падает с плоской горы так долго, что часть её превращается в туман, не долетев до низа.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Salto_Angel_Dry_Season.jpg",
+    "credit": "Berrucomons, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Salto_del_Angel-Canaima-Venezuela03.JPG",
+    "credit": "Diego Delso, CC BY 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/KerepakupaiVen%C3%A1.jpg",
+    "credit": "Stratokumulus, CC BY 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-28_londonmetro.mp4",
+  "title": "Самому старому метро больше 160 лет",
+  "narration": "Первое в мире метро открыли в Лондоне в январе 1863 года. Поезда тогда тянули паровозы, и в тоннелях было дымно. Тем не менее в первый же день метро перевезло десятки тысяч пассажиров.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Constructing_the_Metropolitan_Railway.png",
+    "credit": "Percy William Justyne, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/Metropolitan_Underground_Railway_stations.jpg",
+    "credit": "неизвестный автор, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-28_baobab.mp4",
+  "title": "Баобаб запасает тонны воды",
+  "narration": "Баобаб растёт в засушливых районах Африки. Его толстый ствол работает как бак: дерево запасает в нём много тысяч литров воды на сухой сезон. Некоторые баобабы живут больше тысячи лет.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Milky_Way_over_Avenue_of_Baobabs_%28ann22042n%29.jpg",
+    "credit": "Amirreza Kamkar/IAU OAE, CC BY 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Adansonia_grandidieri04.jpg",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Adansonia_grandidieri_02.jpg",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-28_leonov.mp4",
+  "title": "Первый выход в открытый космос длился 12 минут",
+  "narration": "Восемнадцатого марта 1965 года Алексей Леонов вышел из корабля «Восход-2» в открытый космос. Он пробыл снаружи около двенадцати минут. Скафандр раздулся так, что Леонов не мог вернуться в шлюз. Тогда он сам стравил часть давления и протиснулся внутрь.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Alexei_Leonov.jpg",
+    "credit": "NASA, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/AMERICAN_AND_SOVIET_ASTRONAUTS_-_LEONOV_-_SOVIET_-_APOLLO_SOYUZ_-_NARA_-_17447937.jpg",
+    "credit": "NARA, Public domain",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-28_tern.mp4",
+  "title": "Полярная крачка видит два лета в году",
+  "narration": "Полярная крачка каждый год летит из Арктики в Антарктику и обратно. За год птица преодолевает десятки тысяч километров. Это самая длинная известная миграция среди животных. За жизнь крачка может пролететь расстояние, сравнимое с несколькими полётами до Луны и обратно.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Arctic_tern_%28Sterna_paradisaea%29_attacking%2C_Amsterdam_island%2C_Svalbard.jpg",
+    "credit": "AWeith, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Arctic_tern_family_during_flying_lessons.jpg",
+    "credit": "Andreas Weith, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/250_Arctic_Tern_restored.jpg",
+    "credit": "John James Audubon, Public domain",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-29_vostok.mp4",
+  "title": "Озеро подо льдом Антарктиды",
+  "narration": "Под ледником Антарктиды, на глубине почти четырёх километров, лежит озеро Восток. Оно миллионы лет изолировано от поверхности. В 2012 году российские полярники впервые пробурили лёд до воды озера. Учёные ищут в нём следы микробной жизни.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/Lake_Vostok_NASA.jpg",
+    "credit": "NASA/GSFC, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/USSR_30-year_Annivesary_of_Soviet_Antarctic_Science_Station_Vostok%2C_1987-02-20.jpg",
+    "credit": "Почта СССР, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/2017-02-19_13-13-58_water_provisioning_at_vostok_base_IMG_3098.jpg",
+    "credit": "Akulovz, CC BY 4.0",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-29_moscowmetro.mp4",
+  "title": "Московскому метро больше 90 лет",
+  "narration": "Московское метро открыли пятнадцатого мая 1935 года. Первая линия шла от «Сокольников» до «Парка культуры» с ответвлением к «Смоленской». Многие станции строили как подземные дворцы: с мрамором, мозаиками и люстрами.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Moscow_KievskayaFL_metro_station_asv2018-08.jpg",
+    "credit": "A.Savin, FAL",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Moscow_Elektrozavodskaya_metro_station_asv2018-09.jpg",
+    "credit": "A.Savin, FAL",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Moscow_Rumyantsevo_Metro_station_04-2016.jpg",
+    "credit": "A.Savin, FAL",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-29_dust.mp4",
+  "title": "На Землю каждый день падает космическая пыль",
+  "narration": "Каждый день на Землю из космоса оседает пыль от комет и астероидов. По разным оценкам, это от нескольких десятков до сотни тонн в сутки. Большая часть частиц меньше миллиметра. Их можно найти даже в дождевой воде на крышах городов.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Micrometeorite_inside_dust_mite.jpg",
+    "credit": "Joris.vandorpe, CC0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Micrometeorite_inside_dust_mite2.jpg",
+    "credit": "Joris.vandorpe, CC0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/GEMINI_S-10_-_EXPERIMENTS_-_MICROMETEORITE_PACKAGE_-_MSC_%28s66-44887%29.jpg",
+    "credit": "NASA, Public domain",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-29_panda.mp4",
+  "title": "Панда ест бамбук половину суток",
+  "narration": "Большая панда относится к хищным, но питается почти одним бамбуком. Он плохо усваивается, поэтому панда ест до двенадцати–четырнадцати часов в день. За сутки она может съесть больше десяти килограммов бамбука.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Giant_Panda_%28Ailuropoda_melanoleuca%29_Feeding_on_Bamboo_in_an_Arboreal_Perch.jpg",
+    "credit": "Skip Brown, CC0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
+    "credit": "KQuhen, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/33/Sitting_Panda_Eating_Lazily_15.jpg",
+    "credit": "Amaury Laporte, CC BY 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-30_sondoong.mp4",
+  "title": "Пещера, внутри которой растут джунгли",
+  "narration": "Пещера Шондонг во Вьетнаме — одна из крупнейших в мире. Её залы настолько огромны, что внутри поместился бы городской квартал. Там, где обрушился свод, внутрь падает свет, и прямо в пещере растут деревья.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Son_Doong_Cave_DB_%282%29-edited.jpg",
+    "credit": "Dave Bunnell, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Son_Doong_Cave_DB_%281%29.jpg",
+    "credit": "Dave Bunnell, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Son_Doong_Cave_5.jpg",
+    "credit": "Doug Knuth, CC BY-SA 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-30_titanic.mp4",
+  "title": "Титаник нашли только через 73 года",
+  "narration": "Титаник затонул в апреле 1912 года. Его обломки нашли только в 1985 году на глубине почти четырёх километров. Экспедицию возглавлял океанограф Роберт Баллард. Корабль оказался разломан на две части, лежащие далеко друг от друга.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Titanic_wreck_bow.jpg",
+    "credit": "NOAA/IFE/URI, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Titanic_wreck_model.jpg",
+    "credit": "Kirk, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-30_fennec.mp4",
+  "title": "Огромные уши фенека работают как кондиционер",
+  "narration": "Фенек — самая маленькая лисица в мире. А уши у него огромные, до пятнадцати сантиметров. Через них фенек отдаёт лишнее тепло в жаркой пустыне. А ещё такими ушами он слышит, как под песком двигаются насекомые.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Fennec_Fox_Peek.jpg",
+    "credit": "Anass Errihani, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Fennec_Fox_Family.jpg",
+    "credit": "Mark Dumont, CC BY 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Fennec_Fox_%289163009503%29.jpg",
+    "credit": "Daniel Ramirez, CC BY 2.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-30_uyuni.mp4",
+  "title": "Солончак Уюни превращается в зеркало",
+  "narration": "Солончак Уюни в Боливии — самая большая соляная равнина в мире. После дождя её покрывает тонкий слой воды, и поверхность становится гигантским зеркалом. В нём отражается небо, и кажется, что горизонт исчезает.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Reflection_on_the_Salar_de_Uyuni%2C_bolivia.jpg",
+    "credit": "Christopher Crouzet, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/Isla_del_Pescado%2C_Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_42.JPG",
+    "credit": "Diego Delso, CC BY-SA 4.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg",
+    "credit": "Luca Galuzzi, CC BY-SA 2.5",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-31_rubik.mp4",
+  "title": "У кубика Рубика 43 квинтиллиона комбинаций",
+  "narration": "Кубик придумал венгерский архитектор Эрнё Рубик в 1974 году. У него больше сорока трёх квинтиллионов возможных положений. Но математики доказали, что любое из них можно собрать не больше чем за двадцать ходов.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Rubiks_cube_by_keqs.jpg",
+    "credit": "Lars Karlsson (Keqs), CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Rubik%27s_cube%2C_CN_II.jpg",
+    "credit": "Karsten Disk/Cat, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Speedcube_MoYu_3.jpg",
+    "credit": "多多123, CC BY 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-31_dartfrog.mp4",
+  "title": "Крошечные лягушки с сильным ядом",
+  "narration": "Ужасный листолаз из Колумбии — одна из самых ядовитых лягушек. Длина всего несколько сантиметров. Его яд выделяется через кожу, и индейцы смазывали им наконечники стрел. Интересно, что в неволе без привычной еды такие лягушки постепенно теряют ядовитость.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Phyllobates_terribilis_01.JPG",
+    "credit": "H. Zell, CC BY-SA 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Schrecklicher_Pfeilgiftfrosch_Phyllobates_terribilis.jpg",
+    "credit": "Holger Krisp, CC BY 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Dendrobatidae_Phyllobates_terribilis_2.jpg",
+    "credit": "NasserHalaweh, CC BY-SA 4.0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-31_giants.mp4",
+  "title": "Дорога гигантов из каменных шестигранников",
+  "narration": "На побережье Северной Ирландии из воды выходят тысячи каменных столбов, в основном шестигранных. Это Дорога гигантов. Её создала застывшая лава: остывая, она трескалась на правильные многоугольники. По легенде, дорогу построил великан.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Giant%27s_Causeway_%2814%29.JPG",
+    "credit": "Chmee2, CC BY 3.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Giant%27s_Causeway_%2836834542085%29.jpg",
+    "credit": "Lindy Buckley, CC BY 2.0",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/Giant%27s_Causeway_Panoramic.jpg",
+    "credit": "Jriley17, CC0",
+    "fit": false
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2026-12/rf_2026-12-31_hopper.mp4",
+  "title": "Женщина, которая научила компьютеры понимать слова",
+  "narration": "Грейс Хоппер была математиком и офицером флота США. В 1950-х она создала один из первых компиляторов, программу, которая переводит понятные человеку команды в машинный код. Её идеи легли в основу языка COBOL.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Commodore_Grace_M._Hopper%2C_USN_%28covered%29.jpg",
+    "credit": "James S. Davis, Public domain",
+    "fit": false
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Grace_Hopper_being_promoted_to_Commodore.jpg",
+    "credit": "Pete Souza, Public domain",
+    "fit": false
+   }
+  ]
+ }
+]

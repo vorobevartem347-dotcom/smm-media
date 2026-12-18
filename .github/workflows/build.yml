@@ -1,6 +1,8 @@
 name: build-media
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
   push:
     paths:
       - "jobs/**"
@@ -19,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-      - run: pip install -q edge-tts piper-tts pillow requests
+      - run: pip install -q edge-tts pillow requests
       - run: python tools/build.py
       - name: Commit built media
         if: always()

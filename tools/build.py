@@ -162,19 +162,20 @@ def piper_tts(text, path):
 
 
 async def tts(text, voice, path, rate):
-    try:
-        import edge_tts
-        for attempt in range(3):
-            try:
-                await edge_tts.Communicate(text, voice, rate=rate).save(path)
-                if os.path.getsize(path) > 1000:
-                    return
-            except Exception as e:  # noqa: BLE001 — сервис иногда обрывает соединение
-                print("edge-tts:", repr(e)[:120])
-            await asyncio.sleep(8)
-    except ImportError:
-        pass
-    piper_tts(text, path)
+    """Озвучка только голосом edge-tts (по умолчанию «Светлана»). Без подмены голоса:
+    если сервис недоступен, задание падает и пересобирается следующим запуском."""
+    import edge_tts
+    last = None
+    for attempt in range(6):
+        try:
+            await edge_tts.Communicate(text, voice, rate=rate).save(path)
+            if os.path.getsize(path) > 1000:
+                return
+        except Exception as e:  # noqa: BLE001
+            last = e
+            print("edge-tts:", repr(e)[:120])
+        await asyncio.sleep(15 + attempt * 15)
+    raise last or RuntimeError("tts failed")
 
 
 def duration(path):
@@ -189,7 +190,7 @@ def build_reel(job):
     sentences = split_sentences(job["narration"])
     slides = job["slides"]
     audio = os.path.join(tmp, "voice.mp3")
-    asyncio.run(tts(job["narration"], job.get("voice", "ru-RU-DmitryNeural"), audio, job.get("rate", "+8%")))
+    asyncio.run(tts(job["narration"], job.get("voice", "ru-RU-SvetlanaNeural"), audio, job.get("rate", "+8%")))
     total = duration(audio) + 0.6
     # распределяем предложения по слайдам по порядку
     n = len(slides)
