@@ -254,6 +254,22 @@ def build_reel(job):
     Image.open(os.path.join(tmp, "cover.jpg")).save(cover_path, quality=90)
 
 
+def commit_now(path):
+    """В GitHub Actions сразу публикуем каждый готовый файл, чтобы он был доступен до конца сборки."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    cover = path.rsplit(".", 1)[0] + "_cover.jpg"
+    files = [path] + ([cover] if os.path.exists(cover) else [])
+    subprocess.run(["git", "add", *files], check=False)
+    subprocess.run(["git", "-c", "user.name=smm-media-bot", "-c", "user.email=actions@github.com",
+                    "commit", "-q", "-m", "Собрано: " + os.path.basename(path)], check=False)
+    for _ in range(5):
+        if subprocess.run(["git", "pull", "-q", "--rebase"]).returncode == 0 and \
+           subprocess.run(["git", "push", "-q"]).returncode == 0:
+            return
+        import time; time.sleep(5)
+
+
 BUILDERS = {"post_image": build_post_image, "story_image": build_story_image, "reel": build_reel}
 
 if __name__ == "__main__":
@@ -267,6 +283,7 @@ if __name__ == "__main__":
             try:
                 BUILDERS[job["type"]](job)
                 print("built", job["out"])
+                commit_now(job["out"])
             except Exception as e:  # noqa: BLE001
                 failed += 1
                 print("FAILED", job["out"], repr(e))
