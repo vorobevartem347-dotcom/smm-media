@@ -1,0 +1,385 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Winter-spb.JPG",
+  "out": "media/spbgram/2026-12/spb_2026-12-19_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/Grivtsova_Lane_at_Winter-2.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-20_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/Saint-petersburg-17-winter-janaury-2016.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-21_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/St._Petersburg_im_Winter_2H1A3828WI.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-22_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Blagoveshchensky_Bridge_%28winter_and_ice%29_and_Saint_Isaac%27s_Cathedral.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-23_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Second_Zimny_bridge_in_December_2012.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-24_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bolshoi_Koniushennyi_bridge_in_winter_%282%29.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-25_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Frozen_Neva_River_-_2012.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-26_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Sunset_over_frozen_Neva_Bay.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-27_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Neva-winter.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-28_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/35/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%97%D0%B8%D0%BC%D0%B0_2011%2C_%D0%A1%D0%BD%D0%B5%D0%B3..._St._Petersburg%2C_Winter_2011%2C_Snow..._-_panoramio.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-29_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Weihnachten_in_St._Petersburg.._2H1A8828OB2.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-30_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/The_Winter_Palace_in_Saint_Petersburg._New_Year.JPG",
+  "out": "media/spbgram/2026-12/spb_2026-12-31_morning.jpg"
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Winter_Canal_in_December_2012.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-19_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Saint-Petersburg_Field_of_Mars_in_winter_%282%29.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-20_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Nicholas_Naval_Cathedral_main_facade_Saint_Petersburg.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-21_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Interior_of_Eliseevsky_shop_%28Saint_Petersburg%29_December_2019.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-22_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Liedval%27s_House_in_Saint_Petersburg.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-23_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Spb_06-2017_img32_Main_post_office.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-24_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gostiny_Dvor2010.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-25_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/The_Grand_Palace_in_Peterhof%2C_the_Church_in_a_winter_evening.JPG",
+  "out": "media/spbgram/2026-12/spb_2026-12-26_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Cameron_Gallery_%28winter%29_01.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-27_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Greenhouse_of_Saint_Petersburg_Botanical_Garden_winter_outside.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-28_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Saint_Petersburg%27s_roofs.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-29_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Courtyards_of_SPB_03.jpg",
+  "out": "media/spbgram/2026-12/spb_2026-12-30_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Saint_Petersburg_Stock_Exchange._New_Year.JPG",
+  "out": "media/spbgram/2026-12/spb_2026-12-31_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Christmas_lighting_-_Nevsky_Prospekt_01.jpg",
+  "credit": "Фото: Andrey Korzun, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-18_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Christmas_lighting_-_City_Duma_Tower_01.jpg",
+  "credit": "Фото: Andrey Korzun, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-19_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/New_Year_decorations_on_Manezhnaya_Square_-_SPB1.jpg",
+  "credit": "Фото: Ninara, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-19_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/New_Year_decorations_on_Manezhnaya_Square_%28SPB%29.jpg",
+  "credit": "Фото: Ninara, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-19_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Saint_Petersburg%2C_January_2022._New_Year_decorations_on_the_Malaya_Sadovaya_Street._Monument_to_Catherine_II_is_seen_on_the_background.jpg",
+  "credit": "Фото: Bestalex, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-20_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/New_Year_decorations_on_Manezhnaya_Square_-_SPB.jpg",
+  "credit": "Фото: Ninara, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-20_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/New_Year%27s_eve_in_St._Petersburg%2C_Russia_%2840051554832%29.jpg",
+  "credit": "Фото: Ninara from Helsinki, Finland, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-20_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3._05.12.2019._%D0%A3%D0%BA%D1%80%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B4%D0%BB%D1%8F_%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B5%D0%B9_%D0%B5%D0%BB%D0%BA%D0%B8.jpg",
+  "credit": "Фото: Сергей Шмидт СПБ, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-21_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/IMG_5850_St._Petersburg%2C_Russia_%2828304181169%29.jpg",
+  "credit": "Фото: Ninara from Helsinki, Finland, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-21_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/IMG_4382_St._Petersburg%2C_Russia_%2839105404932%29.jpg",
+  "credit": "Фото: Ninara from Helsinki, Finland, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-21_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/IMG_5869_St._Petersburg%2C_Russia_%2828303609299%29.jpg",
+  "credit": "Фото: Ninara from Helsinki, Finland, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-22_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Herrnhuter_Stern_in_Sankt-Petersburg_2H1A0654WI.jpg",
+  "credit": "Фото: Kora27, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-22_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Installation_auf_dem_Palastbr%C3%BCcke_in_St.Petersburg_2H1A3066WI.jpg",
+  "credit": "Фото: Kora27, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-22_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/St._Petersburg%2C_Across_the_frozen_Neva._%D0%9F%D0%BE_%D0%BB%D1%8C%D0%B4%D1%83_%D0%9D%D0%B5%D0%B2%D1%8B._%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3_-_panoramio.jpg",
+  "credit": "Фото: Николай Максимович, CC BY 3.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-23_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Frozen_Neva_River_-_2012-3.jpg",
+  "credit": "Фото: Hugues, CC BY-SA 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-23_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Winter_Canal_SPB.jpg",
+  "credit": "Фото: Florstein (Telegram:WikiPhoto.Space, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-23_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/41/Second_Winter_Bridge_SPB.jpg",
+  "credit": "Фото: Florstein (Telegram:WikiPhoto.Space, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-24_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Zimny_Canal_Fence_1_in_Saint-Peterburg.JPG",
+  "credit": "Фото: Андрей!, Public domain, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-24_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Zimny_Canal_in_Saint-Peterburg.JPG",
+  "credit": "Фото: Андрей!, CC BY-SA 3.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-24_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B3%D0%BE%D1%84%2C_%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B3%D0%BE%D1%84_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+  "credit": "Фото: Nikolai Bulykin, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-25_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/%D0%A6%D0%B0%D1%80%D0%B8%D1%86%D1%8B%D0%BD_%D0%BF%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BE%D0%BD_%D0%BD%D0%B0_%D0%9E%D0%BB%D1%8C%D0%B3%D0%B8%D0%BD%D0%BE%D0%BC_%D0%BF%D1%80%D1%83%D0%B4%D1%83_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+  "credit": "Фото: IzoeKriv, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-25_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B3%D0%BE%D1%84%2C_%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B3%D0%BE%D1%84%D1%81%D0%BA%D0%B0%D1%8F_10_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+  "credit": "Фото: Nikolai Bulykin, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-25_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Cupola_of_a_belfry_of_Saint_Isaac%27s_Cathedral.jpg",
+  "credit": "Фото: Dmitry Ivanov., CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-26_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Golden_City_Spb.jpg",
+  "credit": "Фото: Irina Kudryavceva, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-26_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/2nd_Zimny_Bridge%2C_St.Petersburg_RUS.jpg",
+  "credit": "Фото: Stefano Vigorelli, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-26_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Winter_Palace_-_Palace_Embankment_facade_%2B_Palace_Bridge%2C_2006_%2801%29.jpg",
+  "credit": "Фото: Bahnfrend, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-27_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Main_facade_of_Kazan_Cathedral%2C_2006_%2801%29.jpg",
+  "credit": "Фото: Bahnfrend, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-27_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Roofs_of_St._Petersburg_%2846654884895%29.jpg",
+  "credit": "Фото: Sergei F from Krasnoznamensk, Russi, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-27_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Roofs_of_Saint-Petersburg.jpg",
+  "credit": "Фото: Ilya1992, CC BY-SA 3.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-28_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Dome_of_Saint_Isaac%27s_Cathedral%2C_Saint_Petersburg%2C_Russia.jpg",
+  "credit": "Фото: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-28_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Dome_of_Trinity_Cathedral_in_St_Petersburg_View_from_north-west.jpg",
+  "credit": "Фото: Dmitry Ivanov., CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-28_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Saint_Isaacs_cathedral_from_Moyca_river.jpg",
+  "credit": "Фото: Wolfgang Mo, CC BY-SA 3.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-29_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Saint_Isaac%27s_Cathedral_from_Alexander_Garden%2C_Saint_Petersburg%2C_2008.jpg",
+  "credit": "Фото: Andrew Swarga, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-29_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Saint_Isaac%27s_Cathedral_-_Dome.jpg",
+  "credit": "Фото: GraceKelly, CC BY-SA 3.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-29_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Dome_of_Kazan_Cathedral_-_SPB_-_2019.jpg",
+  "credit": "Фото: kishjar? from Moscow, Russia, CC BY 2.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-30_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Peter_and_Paul_Fortress_at_sunset%2C_Saint_Petersburg%2C_Russia.jpg",
+  "credit": "Фото: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-30_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Saint_Petersburg_city_under_the_setting_sun%2C_Rostral_Column_of_the_Strelka_of_Vasilievsky_Island%2C_Saint_Petersburg%2C_Russia.jpg",
+  "credit": "Фото: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-30_19.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Buildings_on_Palace_Embankment_%28Saint_Petersburg%29%2C_2006_%2805%29.jpg",
+  "credit": "Фото: Bahnfrend, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-31_12.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Neva_River_in_central_Saint_Petersburg%2C_Russia.jpg",
+  "credit": "Фото: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-31_16.jpg"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Eisskulpturen_2020_in_St._Petersburg_2H1A3668WI.jpg",
+  "credit": "Фото: Kora27, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_story_2026-12-31_19.jpg"
+ }
+]
