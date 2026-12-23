@@ -1,0 +1,8 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Saint_Petersburg._View_to_Palace_Bridge_at_night_%281%29.jpg",
+  "crop": true,
+  "out": "media/spbgram/2026-12/spb_2026-12-23_digest.jpg"
+ }
+]
