@@ -1,0 +1,9 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Christmas_lighting_-_City_Duma_Tower_01.jpg",
+  "crop": true,
+  "credit": "Фото: Andrey Korzun, CC BY-SA 4.0, Wikimedia Commons",
+  "out": "media/spbgram/2026-12/spb_2026-12-28_digest.jpg"
+ }
+]
