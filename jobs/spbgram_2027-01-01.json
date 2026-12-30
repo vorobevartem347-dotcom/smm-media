@@ -1,0 +1,14 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Moika_in_winter.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-01_morning.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Smolny_2013_1.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-01_place.jpg",
+  "crop": false
+ }
+]
