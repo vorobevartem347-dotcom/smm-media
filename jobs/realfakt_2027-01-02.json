@@ -1,0 +1,83 @@
+[
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-02_snowflake.mp4",
+  "title": "Первое фото снежинки сделал фермер",
+  "narration": "Пятнадцатого января 1885 года американский фермер Уилсон Бентли впервые сфотографировал снежинку. Для этого он соединил фотоаппарат с микроскопом. За почти пятьдесят лет он сделал больше пяти тысяч снимков и не нашёл двух одинаковых снежинок. Зато почти у всех было шесть лучей: так молекулы воды выстраиваются в кристалле льда.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c2/SnowflakesWilsonBentley.jpg",
+    "credit": "Wilson Bentley, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Bentley_Snowflake4.jpg",
+    "credit": "Wilson Bentley, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bentley_Snowflake11.jpg",
+    "credit": "Wilson Bentley, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-02_venus.mp4",
+  "title": "Венера вращается медленнее, чем летит вокруг Солнца",
+  "narration": "Один оборот вокруг своей оси Венера делает за двести сорок три земных дня. А вокруг Солнца она облетает за двести двадцать пять. Получается, что оборот вокруг оси длится дольше, чем год. К тому же Венера вращается в обратную сторону, и Солнце там восходит на западе.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/PIA23791-Venus-NewlyProcessedView-20200608.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-02_redspot.mp4",
+  "title": "Шторм на Юпитере больше Земли",
+  "narration": "Большое красное пятно на Юпитере — это гигантский шторм. Астрономы наблюдают его в телескопы уже почти двести лет. Ветер на его краях дует со скоростью больше четырёхсот километров в час. Пятно постепенно уменьшается, но в него всё ещё поместилась бы вся Земля.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Great_Red_Spot_From_Voyager_1.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/PIA01370_Jupiter%27s_Great_Red_Spot.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-02_earthrise.mp4",
+  "title": "Снимок «Восход Земли» сделали почти случайно",
+  "narration": "В сочельник 1968 года экипаж «Аполлона-8» стал первым, кто облетел Луну. Астронавт Уильям Андерс увидел, как из-за лунного горизонта поднимается Земля, и попросил у товарищей цветную плёнку. Так появился снимок «Восход Земли». Он стал одной из самых известных фотографий в истории.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/NASA_Earthrise_AS08-14-2383_Apollo_8_1968-12-24.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   }
+  ]
+ }
+]

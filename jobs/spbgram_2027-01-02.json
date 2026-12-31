@@ -1,0 +1,14 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Zimny_Canal_in_Saint-Peterburg.JPG",
+  "out": "media/spbgram/2027-01/spb_2027-01-02_morning.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mariinsky_Theatre_Saint_Petersburg_Russia_03.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-02_place.jpg",
+  "crop": false
+ }
+]
