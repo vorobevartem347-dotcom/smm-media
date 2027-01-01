@@ -1,0 +1,32 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Winter_Palace_and_the_Alexander_Column_%2820956428660%29.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-03_morning.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Saint_Petersburg_Kunstkamera_from_Neva_04.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-03_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Bolshoi_Koniushennyi_bridge_in_winter_%281%29.jpg",
+  "out": "media/spbgram/2027-01/spb_story_2027-01-03_12.jpg",
+  "credit": "Фото: Obakeneko, CC BY 3.0, Wikimedia Commons"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Kunstkamera_SPB.jpg",
+  "out": "media/spbgram/2027-01/spb_story_2027-01-03_16.jpg",
+  "credit": "Фото: Florstein, CC BY-SA 4.0, Wikimedia Commons"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fontanka_river_in_St._Petersburg_%2821135647732%29.jpg",
+  "out": "media/spbgram/2027-01/spb_story_2027-01-03_19.jpg",
+  "credit": "Фото: Jorge Láscar, CC BY 2.0, Wikimedia Commons"
+ }
+]

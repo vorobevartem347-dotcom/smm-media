@@ -1,0 +1,75 @@
+[
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-03_perihelion.mp4",
+  "title": "Зимой Земля ближе всего к Солнцу",
+  "narration": "В начале января Земля ближе всего к Солнцу за весь год. В 2027 году это происходит третьего января: нас разделяет около ста сорока семи миллионов километров. А в начале июля Земля дальше от Солнца примерно на пять миллионов километров. Значит, зима у нас не из-за расстояния. Всё дело в наклоне земной оси: зимой солнечные лучи падают на северное полушарие под острым углом и греют слабее.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/The_Blue_Marble.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+    "credit": "NASA/SDO, Public domain",
+    "fit": true
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-03_whitesnow.mp4",
+  "title": "Лёд прозрачный, а снег белый. Почему?",
+  "narration": "Лёд прозрачный, а снег кажется белым, хотя это тот же замёрзший водяной пар. Дело в том, что снежинка состоит из множества крошечных ледяных граней. Свет много раз отражается и преломляется на них и рассеивается во все стороны. Все цвета рассеиваются почти одинаково, а вместе они дают белый. По той же причине белой кажется морская пена, хотя вода прозрачна.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Snowflake_-_Flickr_-_Alexey_Kljatov.jpg",
+    "credit": "Alexey Kljatov, CC BY 2.0",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Snowflake_-_Flickr_-_Alexey_Kljatov.jpg",
+    "credit": "Alexey Kljatov, CC BY 2.0"
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-03_iss.mp4",
+  "title": "16 рассветов в сутки на МКС",
+  "narration": "Международная космическая станция летит вокруг Земли на высоте около четырёхсот километров. Её скорость почти двадцать восемь тысяч километров в час. Один виток она делает примерно за полтора часа. Поэтому экипаж видит около шестнадцати восходов и шестнадцати закатов в сутки. Чтобы не сбиться, на станции живут по единому времени и спят по расписанию.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/STS132_undocking_iss5.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/STS132_undocking_iss5.jpg",
+    "credit": "NASA, Public domain"
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-03_moonaway.mp4",
+  "title": "Луна каждый год удаляется от Земли",
+  "narration": "Луна каждый год отдаляется от Земли примерно на три целых восемь десятых сантиметра. Это измеряют лазером: экипажи «Аполлонов» оставили на Луне отражатели, и учёные засекают, за сколько свет долетает туда и обратно. Причина в приливах. Они понемногу тормозят вращение Земли, а Луна получает эту энергию и поднимается всё выше. Поэтому сутки на Земле очень медленно становятся длиннее.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+    "credit": "Gregory H. Revera, CC BY-SA 3.0",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+    "credit": "Gregory H. Revera, CC BY-SA 3.0"
+   }
+  ]
+ }
+]
