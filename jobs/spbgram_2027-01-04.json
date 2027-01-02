@@ -1,0 +1,32 @@
+[
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/%D0%98%D1%81%D0%B0%D0%B0%D0%BA%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-04_morning.jpg",
+  "crop": false
+ },
+ {
+  "type": "post_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Main_facade_of_Kazan_Cathedral%2C_2006_%2801%29.jpg",
+  "out": "media/spbgram/2027-01/spb_2027-01-04_place.jpg",
+  "crop": false
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Winter_sunrise_on_Nevsky_Prospekt_03.JPG",
+  "out": "media/spbgram/2027-01/spb_story_2027-01-04_12.jpg",
+  "credit": "Фото: Andrey Korzun, CC BY-SA 4.0, Wikimedia Commons"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Dome_of_Kazan_Cathedral_-_SPB_-_2019.jpg",
+  "out": "media/spbgram/2027-01/spb_story_2027-01-04_16.jpg",
+  "credit": "Фото: kishjar? from Moscow, Russia, CC BY 2.0, Wikimedia Commons"
+ },
+ {
+  "type": "story_image",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Saint_Petersburg._View_to_Palace_Bridge_at_night_%281%29.jpg",
+  "out": "media/spbgram/2027-01/spb_story_2027-01-04_19.jpg",
+  "credit": "Фото: Bestalex, CC BY-SA 4.0, Wikimedia Commons"
+ }
+]

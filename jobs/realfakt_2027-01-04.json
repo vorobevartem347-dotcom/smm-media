@@ -1,0 +1,74 @@
+[
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-04_sunmass.mp4",
+  "title": "Почти вся масса Солнечной системы — в Солнце",
+  "narration": "Солнце содержит около девяноста девяти целых восьми десятых процента всей массы Солнечной системы. Все планеты, спутники, астероиды и кометы вместе весят меньше двух десятых процента. По объёму внутрь Солнца поместилось бы больше миллиона таких планет, как Земля. А даже Юпитер, самая большая планета, легче Солнца примерно в тысячу раз.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+    "credit": "NASA/SDO, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Sun_-_SDO_-_2014-06-10_304.jpg",
+    "credit": "NASA/SDO, Public domain"
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-04_chimborazo.mp4",
+  "title": "Земля — не идеальный шар",
+  "narration": "Земля не идеальный шар. Из-за вращения она немного сплюснута у полюсов, и экваториальный радиус примерно на двадцать один километр больше полярного. Поэтому самая далёкая от центра Земли точка — не вершина Эвереста, а вершина вулкана Чимборасо в Эквадоре. Она стоит почти на экваторе и дальше от центра планеты примерно на два километра, хотя сама гора ниже Эвереста больше чем на два с половиной километра.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/The_Blue_Marble.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/The_Blue_Marble.jpg",
+    "credit": "NASA, Public domain"
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-04_moonday.mp4",
+  "title": "Сутки на Луне длятся почти месяц",
+  "narration": "Луна всегда повёрнута к Земле одной стороной: оборот вокруг своей оси она делает за то же время, что и оборот вокруг Земли. Поэтому солнечные сутки на Луне длятся около двадцати девяти с половиной земных суток. Почти две недели длится день, и поверхность нагревается больше чем до ста градусов. Потом наступает такая же долгая ночь, и становится холоднее минус ста пятидесяти.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg",
+    "credit": "Gregory H. Revera, CC BY-SA 3.0",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg",
+    "credit": "NASA / Neil Armstrong, public domain"
+   }
+  ]
+ },
+ {
+  "type": "reel",
+  "out": "media/real_fakt/2027-01/rf_2027-01-04_taller.mp4",
+  "title": "В космосе люди становятся выше",
+  "narration": "В невесомости позвоночник больше не сжимается под весом тела. Межпозвоночные диски немного расправляются, и за несколько недель на орбите космонавты становятся выше на несколько сантиметров. Поэтому кресла и скафандры делают с запасом по росту. После возвращения на Землю позвоночник снова сжимается, и рост постепенно становится прежним.",
+  "voice": "ru-RU-SvetlanaNeural",
+  "slides": [
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/STS132_undocking_iss5.jpg",
+    "credit": "NASA, Public domain",
+    "fit": true
+   },
+   {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/STS132_undocking_iss5.jpg",
+    "credit": "NASA, Public domain"
+   }
+  ]
+ }
+]
